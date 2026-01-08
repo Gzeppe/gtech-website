@@ -1,0 +1,472 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gtech LLC — Technical Solutions for Any Size Business</title>
+  <meta name="description" content="Gtech LLC helps small and growing businesses solve recurring operational and technical pain points with practical, modern solutions." />
+  <meta name="theme-color" content="#0b1220" />
+
+  <!-- Tailwind (CDN for quick launch). For production, switch to a Tailwind build pipeline. -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    /* Subtle background noise */
+    .noise {
+      background-image: radial-gradient(rgba(255,255,255,0.05) 1px, transparent 1px);
+      background-size: 24px 24px;
+      mask-image: radial-gradient(circle at 30% 20%, black 0%, transparent 70%);
+    }
+  </style>
+</head>
+
+<body class="bg-slate-950 text-slate-100 selection:bg-slate-200 selection:text-slate-950">
+  <!-- Top Bar -->
+  <header class="sticky top-0 z-50 border-b border-white/10 bg-slate-950/80 backdrop-blur">
+    <div class="mx-auto flex max-w-6xl items-center justify-between px-4 py-3">
+      <a href="#top" class="flex items-center gap-2">
+        <div class="h-9 w-9 rounded-xl bg-white/10 ring-1 ring-white/10 grid place-items-center font-semibold">
+          G
+        </div>
+        <div class="leading-tight">
+          <div class="font-semibold">Gtech LLC</div>
+          <div class="text-xs text-slate-300">Norwalk, CT • Fairfield County</div>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-6 text-sm text-slate-200">
+        <a class="hover:text-white" href="#services">Services</a>
+        <a class="hover:text-white" href="#process">Process</a>
+        <a class="hover:text-white" href="#pricing">Pricing</a>
+        <a class="hover:text-white" href="#about">About</a>
+        <a class="hover:text-white" href="#contact">Contact</a>
+      </nav>
+
+      <a href="#contact"
+         class="inline-flex items-center justify-center rounded-xl bg-white px-4 py-2 text-sm font-semibold text-slate-950 hover:bg-slate-200 transition">
+        Get a Quote
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <main id="top">
+    <section class="relative overflow-hidden">
+      <div class="absolute inset-0 noise opacity-60"></div>
+      <div class="absolute -top-24 left-1/2 h-80 w-[42rem] -translate-x-1/2 rounded-full bg-indigo-500/20 blur-3xl"></div>
+      <div class="absolute -bottom-24 left-1/3 h-80 w-[42rem] -translate-x-1/2 rounded-full bg-cyan-500/20 blur-3xl"></div>
+
+      <div class="relative mx-auto max-w-6xl px-4 py-16 sm:py-20">
+        <div class="grid items-center gap-10 lg:grid-cols-2">
+          <div>
+            <p class="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-3 py-1 text-xs text-slate-200">
+              <span class="h-2 w-2 rounded-full bg-emerald-400"></span>
+              Technical solutions • small business to enterprise
+            </p>
+
+            <h1 class="mt-5 text-4xl font-semibold tracking-tight sm:text-5xl">
+              Solve the recurring problems that slow your business down.
+            </h1>
+
+            <p class="mt-4 text-lg text-slate-300">
+              Gtech LLC helps companies in Norwalk and Fairfield County build practical, modern solutions:
+              websites, automations, integrations, and operational fixes that actually stick.
+            </p>
+
+            <div class="mt-7 flex flex-col gap-3 sm:flex-row">
+              <a href="#contact"
+                 class="inline-flex items-center justify-center rounded-xl bg-white px-5 py-3 font-semibold text-slate-950 hover:bg-slate-200 transition">
+                Tell me your biggest pain point
+              </a>
+
+              <a href="#pricing"
+                 class="inline-flex items-center justify-center rounded-xl border border-white/15 bg-white/5 px-5 py-3 font-semibold text-white hover:bg-white/10 transition">
+                See pricing
+              </a>
+            </div>
+
+            <div class="mt-8 grid grid-cols-3 gap-3 text-xs text-slate-300">
+              <div class="rounded-xl border border-white/10 bg-white/5 p-3">
+                <div class="font-semibold text-white">Fast</div>
+                <div class="mt-1">Launch in days/weeks</div>
+              </div>
+              <div class="rounded-xl border border-white/10 bg-white/5 p-3">
+                <div class="font-semibold text-white">Clear</div>
+                <div class="mt-1">Simple scope & deliverables</div>
+              </div>
+              <div class="rounded-xl border border-white/10 bg-white/5 p-3">
+                <div class="font-semibold text-white">Reliable</div>
+                <div class="mt-1">Support & maintenance options</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="rounded-2xl border border-white/10 bg-white/5 p-6 shadow-2xl">
+            <div class="flex items-start justify-between gap-4">
+              <div>
+                <div class="text-sm text-slate-300">Mission</div>
+                <div class="mt-1 text-xl font-semibold">Technical solutions for any size company.</div>
+              </div>
+              <div class="rounded-xl bg-white/10 px-3 py-2 text-xs text-slate-200 ring-1 ring-white/10">
+                Norwalk, CT
+              </div>
+            </div>
+
+            <div class="mt-6 space-y-4">
+              <div class="rounded-xl border border-white/10 bg-slate-950/40 p-4">
+                <div class="text-sm font-semibold text-white">What I do best</div>
+                <ul class="mt-2 space-y-2 text-sm text-slate-300">
+                  <li>• Modern websites that convert</li>
+                  <li>• Automations to remove repetitive work</li>
+                  <li>• Integrations that connect your tools</li>
+                  <li>• Practical fixes for recurring issues</li>
+                </ul>
+              </div>
+
+              <div class="rounded-xl border border-white/10 bg-slate-950/40 p-4">
+                <div class="text-sm font-semibold text-white">Best fit</div>
+                <p class="mt-2 text-sm text-slate-300">
+                  Small businesses who need a dependable technical partner—without enterprise overhead.
+                </p>
+              </div>
+            </div>
+
+            <div class="mt-6 flex items-center justify-between rounded-xl border border-white/10 bg-white/5 p-4">
+              <div>
+                <div class="text-xs text-slate-300">Typical response time</div>
+                <div class="text-sm font-semibold text-white">Same day (weekdays)</div>
+              </div>
+              <a href="#contact" class="text-sm font-semibold text-white hover:text-slate-200">
+                Contact →
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="border-t border-white/10">
+      <div class="mx-auto max-w-6xl px-4 py-16">
+        <div class="flex items-end justify-between gap-6">
+          <div>
+            <h2 class="text-2xl font-semibold">Services</h2>
+            <p class="mt-2 text-slate-300">Pick the outcome you want. I’ll handle the technical path to get there.</p>
+          </div>
+        </div>
+
+        <div class="mt-8 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+          <!-- Card -->
+          <div class="rounded-2xl border border-white/10 bg-white/5 p-6">
+            <div class="text-sm font-semibold">Websites</div>
+            <p class="mt-2 text-sm text-slate-300">
+              Modern, mobile-first sites that look premium and load fast. Perfect for local service businesses.
+            </p>
+            <ul class="mt-4 space-y-2 text-sm text-slate-300">
+              <li>• Landing pages & multi-page sites</li>
+              <li>• SEO fundamentals + analytics</li>
+              <li>• Forms, lead capture, CTAs</li>
+            </ul>
+          </div>
+
+          <div class="rounded-2xl border border-white/10 bg-white/5 p-6">
+            <div class="text-sm font-semibold">Automation</div>
+            <p class="mt-2 text-sm text-slate-300">
+              Remove repetitive work with practical automations that save hours each month.
+            </p>
+            <ul class="mt-4 space-y-2 text-sm text-slate-300">
+              <li>• Email + spreadsheet workflows</li>
+              <li>• Scheduling and follow-ups</li>
+              <li>• Data cleanup and reporting</li>
+            </ul>
+          </div>
+
+          <div class="rounded-2xl border border-white/10 bg-white/5 p-6">
+            <div class="text-sm font-semibold">Integrations</div>
+            <p class="mt-2 text-sm text-slate-300">
+              Connect your tools so information flows correctly—less manual entry, fewer mistakes.
+            </p>
+            <ul class="mt-4 space-y-2 text-sm text-slate-300">
+              <li>• CRM + forms + email</li>
+              <li>• Payment + invoicing pipelines</li>
+              <li>• API-driven workflows</li>
+            </ul>
+          </div>
+
+          <div class="rounded-2xl border border-white/10 bg-white/5 p-6">
+            <div class="text-sm font-semibold">Fixes & Troubleshooting</div>
+            <p class="mt-2 text-sm text-slate-300">
+              If something keeps breaking or taking too long, I’ll diagnose it and stabilize it.
+            </p>
+            <ul class="mt-4 space-y-2 text-sm text-slate-300">
+              <li>• Performance + reliability</li>
+              <li>• Tooling and process cleanup</li>
+              <li>• Root-cause documentation</li>
+            </ul>
+          </div>
+
+          <div class="rounded-2xl border border-white/10 bg-white/5 p-6">
+            <div class="text-sm font-semibold">Hosting & Maintenance</div>
+            <p class="mt-2 text-sm text-slate-300">
+              Keep your site secure, updated, and supported—without worrying about the tech stack.
+            </p>
+            <ul class="mt-4 space-y-2 text-sm text-slate-300">
+              <li>• Updates + backups</li>
+              <li>• Uptime monitoring</li>
+              <li>• Ongoing improvements</li>
+            </ul>
+          </div>
+
+          <div class="rounded-2xl border border-white/10 bg-white/5 p-6">
+            <div class="text-sm font-semibold">“Technical Partner” Retainer</div>
+            <p class="mt-2 text-sm text-slate-300">
+              A monthly bucket of time for anything recurring: fixes, improvements, and support.
+            </p>
+            <ul class="mt-4 space-y-2 text-sm text-slate-300">
+              <li>• Predictable monthly cost</li>
+              <li>• Priority response</li>
+              <li>• Quarterly roadmap</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Process -->
+    <section id="process" class="border-t border-white/10">
+      <div class="mx-auto max-w-6xl px-4 py-16">
+        <h2 class="text-2xl font-semibold">Process</h2>
+        <p class="mt-2 text-slate-300">
+          Simple and direct: identify the pain point, confirm it’s recurring, then implement a solution that lasts.
+        </p>
+
+        <div class="mt-8 grid gap-4 lg:grid-cols-3">
+          <div class="rounded-2xl border border-white/10 bg-white/5 p-6">
+            <div class="text-xs text-slate-300">Step 1</div>
+            <div class="mt-1 text-lg font-semibold">Biggest pain point</div>
+            <p class="mt-2 text-sm text-slate-300">
+              What’s costing you time, money, or customers right now?
+            </p>
+          </div>
+
+          <div class="rounded-2xl border border-white/10 bg-white/5 p-6">
+            <div class="text-xs text-slate-300">Step 2</div>
+            <div class="mt-1 text-lg font-semibold">Is it recurring?</div>
+            <p class="mt-2 text-sm text-slate-300">
+              If it keeps happening, it’s a system problem—and systems can be fixed.
+            </p>
+          </div>
+
+          <div class="rounded-2xl border border-white/10 bg-white/5 p-6">
+            <div class="text-xs text-slate-300">Step 3</div>
+            <div class="mt-1 text-lg font-semibold">Implement + support</div>
+            <p class="mt-2 text-sm text-slate-300">
+              Build the solution, document it, and keep it stable with optional monthly care.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section id="pricing" class="border-t border-white/10">
+      <div class="mx-auto max-w-6xl px-4 py-16">
+        <h2 class="text-2xl font-semibold">Pricing</h2>
+        <p class="mt-2 text-slate-300">
+          Transparent packages. Clear deliverables. No surprises.
+        </p>
+
+        <div class="mt-8 grid gap-4 lg:grid-cols-3">
+          <!-- Starter -->
+          <div class="rounded-2xl border border-white/10 bg-white/5 p-6">
+            <div class="flex items-start justify-between">
+              <div>
+                <div class="text-lg font-semibold">Starter</div>
+                <div class="text-sm text-slate-300">For small local businesses</div>
+              </div>
+              <div class="rounded-xl bg-white/10 px-3 py-1 text-xs ring-1 ring-white/10">Most common</div>
+            </div>
+            <div class="mt-4 text-3xl font-semibold">$2k–$3.5k</div>
+            <ul class="mt-4 space-y-2 text-sm text-slate-300">
+              <li>• 1–5 pages</li>
+              <li>• Mobile-first + fast</li>
+              <li>• Contact form</li>
+              <li>• Basic SEO + analytics</li>
+            </ul>
+          </div>
+
+          <!-- Growth -->
+          <div class="rounded-2xl border border-white/10 bg-white/5 p-6">
+            <div>
+              <div class="text-lg font-semibold">Growth</div>
+              <div class="text-sm text-slate-300">For lead generation + scaling</div>
+            </div>
+            <div class="mt-4 text-3xl font-semibold">$4.5k–$7.5k</div>
+            <ul class="mt-4 space-y-2 text-sm text-slate-300">
+              <li>• 6–12 pages</li>
+              <li>• Better content structure</li>
+              <li>• Local SEO setup</li>
+              <li>• Conversion-focused layout</li>
+            </ul>
+          </div>
+
+          <!-- Pro -->
+          <div class="rounded-2xl border border-white/10 bg-white/5 p-6">
+            <div>
+              <div class="text-lg font-semibold">Pro / Custom</div>
+              <div class="text-sm text-slate-300">Automations + integrations</div>
+            </div>
+            <div class="mt-4 text-3xl font-semibold">$8k+</div>
+            <ul class="mt-4 space-y-2 text-sm text-slate-300">
+              <li>• Custom features</li>
+              <li>• Integrations (CRM, payments, etc.)</li>
+              <li>• Advanced forms / workflows</li>
+              <li>• Roadmap + support options</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="mt-8 rounded-2xl border border-white/10 bg-white/5 p-6">
+          <div class="flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
+            <div>
+              <div class="text-sm font-semibold">Need hourly help?</div>
+              <div class="text-sm text-slate-300">Standard: $110/hr • Small business rate: $90/hr • Rush: $150/hr</div>
+            </div>
+            <a href="#contact" class="inline-flex items-center justify-center rounded-xl bg-white px-5 py-3 font-semibold text-slate-950 hover:bg-slate-200 transition">
+              Get an estimate
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="border-t border-white/10">
+      <div class="mx-auto max-w-6xl px-4 py-16">
+        <h2 class="text-2xl font-semibold">About Gtech LLC</h2>
+        <p class="mt-2 max-w-3xl text-slate-300">
+          I’m a practical, solutions-first technologist based in Norwalk, Connecticut.
+          My goal is simple: understand what’s repeatedly causing friction in your business—and fix it with technology
+          that’s easy to use, easy to maintain, and built to last.
+        </p>
+
+        <div class="mt-8 grid gap-4 md:grid-cols-3">
+          <div class="rounded-2xl border border-white/10 bg-white/5 p-6">
+            <div class="font-semibold">Local & accountable</div>
+            <p class="mt-2 text-sm text-slate-300">You’re not dealing with a faceless agency. You’re dealing with me.</p>
+          </div>
+          <div class="rounded-2xl border border-white/10 bg-white/5 p-6">
+            <div class="font-semibold">Business-minded</div>
+            <p class="mt-2 text-sm text-slate-300">I focus on outcomes: time saved, leads generated, errors reduced.</p>
+          </div>
+          <div class="rounded-2xl border border-white/10 bg-white/5 p-6">
+            <div class="font-semibold">Simple deliverables</div>
+            <p class="mt-2 text-sm text-slate-300">Clear scope, clean handoff, optional care plan.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="border-t border-white/10">
+      <div class="mx-auto max-w-6xl px-4 py-16">
+        <div class="rounded-2xl border border-white/10 bg-white/5 p-8">
+          <h2 class="text-2xl font-semibold">Contact</h2>
+          <p class="mt-2 text-slate-300">
+            Tell me your biggest pain point. If it’s recurring, we’ll turn it into a system.
+          </p>
+
+          <div class="mt-8 grid gap-6 lg:grid-cols-2">
+            <form
+              action="https://formspree.io/f/xkogdlzq"
+              method="POST"
+              class="space-y-4"
+            >
+              <div>
+                <label class="text-sm text-slate-300">Name</label>
+                <input
+                  name="name"
+                  required
+                  class="mt-2 w-full rounded-xl border border-white/10 bg-slate-950/40 px-4 py-3 text-white placeholder:text-slate-500 outline-none focus:ring-2 focus:ring-white/20"
+                  placeholder="Your name"
+                />
+              </div>
+
+              <div>
+                <label class="text-sm text-slate-300">Email</label>
+                <input
+                  name="email"
+                  type="email"
+                  required
+                  class="mt-2 w-full rounded-xl border border-white/10 bg-slate-950/40 px-4 py-3 text-white placeholder:text-slate-500 outline-none focus:ring-2 focus:ring-white/20"
+                  placeholder="you@company.com"
+                />
+              </div>
+
+              <div>
+                <label class="text-sm text-slate-300">What’s the recurring problem?</label>
+                <textarea
+                  name="message"
+                  required
+                  rows="4"
+                  class="mt-2 w-full rounded-xl border border-white/10 bg-slate-950/40 px-4 py-3 text-white placeholder:text-slate-500 outline-none focus:ring-2 focus:ring-white/20"
+                  placeholder="Example: We miss leads because contact forms aren’t getting answered fast enough..."
+                ></textarea>
+              </div>
+
+              <input type="hidden" name="source" value="gtechllc.com contact form" />
+
+              <button
+                type="submit"
+                class="inline-flex w-full items-center justify-center rounded-xl bg-white px-5 py-3 font-semibold text-slate-950 hover:bg-slate-200 transition"
+              >
+                Send
+              </button>
+
+              <p class="text-xs text-slate-400">
+                You’ll get a confirmation after submitting.
+              </p>
+            </form>
+
+            <div class="rounded-2xl border border-white/10 bg-slate-950/40 p-6">
+              <div class="text-sm font-semibold">What happens next</div>
+              <ol class="mt-3 space-y-3 text-sm text-slate-300">
+                <li><span class="text-white font-semibold">1)</span> Quick call (10–15 min) to confirm fit</li>
+                <li><span class="text-white font-semibold">2)</span> Discovery + plan (fixed fee, credited if you sign)</li>
+                <li><span class="text-white font-semibold">3)</span> Proposal with timeline + deliverables</li>
+              </ol>
+
+              <div class="mt-6 rounded-xl border border-white/10 bg-white/5 p-4">
+                <div class="text-xs text-slate-300">Service area</div>
+                <div class="mt-1 text-sm font-semibold text-white">
+                  Norwalk • Fairfield County • Remote projects available
+                </div>
+              </div>
+
+              <div class="mt-6 text-sm text-slate-300">
+                <div class="font-semibold text-white">Mission</div>
+                <p class="mt-2">
+                  Find technical solutions for any size company—big or small.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <footer class="mt-10 flex flex-col items-center justify-between gap-3 border-t border-white/10 pt-6 text-sm text-slate-400 md:flex-row">
+          <div>© <span id="year"></span> Gtech LLC. All rights reserved.</div>
+          <div class="flex items-center gap-4">
+            <a class="hover:text-white" href="#services">Services</a>
+            <a class="hover:text-white" href="#pricing">Pricing</a>
+            <a class="hover:text-white" href="#contact">Contact</a>
+          </div>
+        </footer>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
